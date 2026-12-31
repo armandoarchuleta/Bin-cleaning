@@ -1,0 +1,31 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bin Cleaning | Western Slope Solutions</title><link rel="stylesheet" href="style.css"></head><body>
+<header class="top"><img src="logo.jpg" alt="Western Slope Solutions LLC"></header>
+<div class="wrap">
+<h1>Trash Bin Cleaning</h1>
+<p id="zones" style="color:#b5b5b5"></p>
+<div id="msg"></div>
+<form id="f">
+<div class="card"><h2>1. Pick a plan</h2><div class="plans" id="plans"></div>
+<p id="priceline" style="text-align:center;margin:10px 0 0"></p></div>
+
+<div class="card"><h2>2. Your details</h2>
+<label>Full name</label><input name="name" required autocomplete="name">
+<div class="row"><div><label>Phone</label><input name="phone" type="tel" required autocomplete="tel"></div>
+<div><label>Email</label><input name="email" type="email" required autocomplete="email"></div></div>
+<label>Service address</label><input name="address" required autocomplete="street-address">
+<div class="row"><div><label>ZIP code</label><input name="zip" inputmode="numeric" maxlength="5" required></div>
+<div><label>Number of bins</label><input name="bins" type="number" min="1" max="20" value="2" required></div></div>
+<div id="zipmsg"></div>
+<label>Preferred pickup day</label><select name="pickup_day"></select></div>
+
+<div class="card"><h2>3. Service agreement</h2>
+<div class="agree" id="agree"></div>
+<label style="margin-top:12px"><input type="checkbox" id="agreeck" style="width:auto"> I have read and agree to the service agreement</label>
+<label>Sign with your finger</label><canvas id="sig"></canvas>
+<button type="button" class="ghost small" id="clr">Clear signature</button></div>
+
+<button id="go" style="width:100%;font-size:1.15rem">Continue to secure payment</button>
+<p style="text-align:center;color:#888;font-size:.85rem">Payments by Stripe. Questions? Call <a id="tel"></a></p>
+</form></div>
+<script src="signup.js"></script></body></html>
