@@ -15,7 +15,7 @@ const api = async (body) => {
 };
 
 async function load() {
-  D = await api();
+  D = await api();D = JSON.parse(JSON.stringify(await api()), (k, v) => typeof v === 'string' ? v.replace(/[<>"]/g, '') : v);
   $('#login').style.display = 'none'; $('#app').style.display = 'block';
   render();
 }
