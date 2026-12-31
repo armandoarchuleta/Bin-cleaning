@@ -1,0 +1,25 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hub | Western Slope Solutions</title><link rel="stylesheet" href="style.css"></head><body>
+<header class="top"><img src="logo.jpg" alt="Western Slope Solutions"></header>
+<div class="wrap wide">
+<div id="login" class="card" style="max-width:400px;margin:30px auto">
+<h2>Owner hub</h2><label>Password</label><input id="pw" type="password"><br><br>
+<button id="lg">Log in</button><div id="lm"></div></div>
+
+<div id="app" style="display:none">
+<div class="tiles" style="margin-top:14px">
+<div class="card stat o"><div>Owes</div><div class="n" id="sO">$0</div></div>
+<div class="card stat p"><div>Paid</div><div class="n" id="sP">$0</div></div>
+<div class="card stat r"><div>Remaining</div><div class="n" id="sR">$0</div></div>
+</div>
+<div class="card"><h2>Due this week</h2><div id="due" class="scroll"></div></div>
+<div class="tiles">
+<div class="tile on" data-v="customers">Customers</div>
+<div class="tile" data-v="schedule">Schedule / Routes</div>
+<div class="tile" data-v="payments">Payments</div>
+<div class="tile" data-v="expenses">Expenses</div>
+<div class="tile" data-v="share">Share / QR</div>
+</div>
+<div class="card" id="view"></div>
+</div></div>
+<script src="hub.js"></script></body></html>
