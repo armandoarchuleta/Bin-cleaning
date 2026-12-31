@@ -1,0 +1,5 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Manage plan</title><link rel="stylesheet" href="style.css"></head><body>
+<header class="top"><img src="logo.jpg" alt="Western Slope Solutions"></header>
+<div class="wrap"><div class="card"><h2>Manage your plan</h2><p>Update your card, pause or cancel. Enter the email and phone you signed up with.</p>
+<div id="m"></div><form id="f"><label>Email</label><input name="email" type="email" required><label>Phone</label><input name="phone" type="tel" required><br><br><button>Open billing portal</button></form></div></div>
+<script>f.onsubmit=async e=>{e.preventDefault();const r=await fetch('/api/portal',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(Object.fromEntries(new FormData(f)))});const j=await r.json();if(j.url)location.href=j.url;else m.innerHTML='<div class="msg err">'+j.error+'</div>'}</script></body></html>
